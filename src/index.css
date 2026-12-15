@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gs-green: #00ae58;
+  --color-gs-dark: #1a3311;
+  --color-gs-light: #f0f7eb;
+  --color-gs-bg: #fdfcf0;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #fdfcf0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply antialiased;
+  }
+
+  button,
+  input {
+    touch-action: manipulation;
+  }
+}
